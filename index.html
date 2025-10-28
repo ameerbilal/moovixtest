@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+    <script src="https://cdn.jsdelivr.net/npm/emailjs-com@3/dist/email.min.js"></script>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Moovix Studio</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <h1 id="title">Moovix Studio</h1>
+    <button id="lang-toggle">English</button>
+  </header>
+
+  <main>
+    <section class="cards">
+      <!-- بطاقة 1 -->
+      <div class="card">
+        <h2 data-ar="تصوير عادي" data-en="Standard Shoot">تصوير عادي</h2>
+        <p data-ar="جلسة تصوير عادية للمناسبات أو الصور الشخصية، بجودة عالية وإضاءة احترافية."
+           data-en="A standard photo session for events or personal portraits, with high-quality lighting.">
+           جلسة تصوير عادية للمناسبات أو الصور الشخصية، بجودة عالية وإضاءة احترافية.
+        </p>
+        <span class="price" data-ar="السعر: 60 دينار" data-en="Price: 60 JOD">السعر: 60 دينار</span>
+        <button class="book-btn" data-ar="احجز الآن" data-en="Book Now">احجز الآن</button>
+      </div>
+
+      <!-- بطاقة 2 -->
+      <div class="card">
+        <h2 data-ar="تصوير VIP" data-en="VIP Shoot">تصوير VIP</h2>
+        <p data-ar="جلسة تصوير فاخرة بتفاصيل سينمائية وإضاءة مميزة تناسب الذوق الراقي."
+           data-en="A luxurious cinematic photo session with premium lighting and artistic direction.">
+           جلسة تصوير فاخرة بتفاصيل سينمائية وإضاءة مميزة تناسب الذوق الراقي.
+        </p>
+        <span class="price" data-ar="السعر: 120 دينار" data-en="Price: 120 JOD">السعر: 120 دينار</span>
+        <button class="book-btn" data-ar="احجز الآن" data-en="Book Now">احجز الآن</button>
+      </div>
+
+      <!-- بطاقة 3 -->
+      <div class="card">
+        <h2 data-ar="تصوير منتجات" data-en="Product Shoot">تصوير منتجات</h2>
+        <p data-ar="تصوير احترافي للمنتجات بخلفيات جذابة لإبراز التفاصيل الدقيقة بجودة عالية."
+           data-en="Professional product photography with stylish backgrounds to highlight every detail.">
+           تصوير احترافي للمنتجات بخلفيات جذابة لإبراز التفاصيل الدقيقة بجودة عالية.
+        </p>
+        <span class="price" data-ar="السعر: 60 دينار" data-en="Price: 60 JOD">السعر: 60 دينار</span>
+        <button class="book-btn" data-ar="احجز الآن" data-en="Book Now">احجز الآن</button>
+      </div>
+    </section>
+  </main>
+
+  <!-- نافذة الحجز -->
+  <div class="booking-form" id="booking-form">
+    <div class="form-content">
+      <h2 id="form-title" data-ar="حجز جلسة تصوير" data-en="Book a Photo Session">حجز جلسة تصوير</h2>
+      <label data-ar="الاسم:" data-en="Name:">الاسم:</label>
+      <input type="text" id="name" placeholder="اكتب اسمك" />
+
+      <label data-ar="رقم الهاتف:" data-en="Phone Number:">رقم الهاتف:</label>
+      <input type="text" id="phone" placeholder="07XXXXXXXX" />
+
+      <label data-ar="نوع التصوير:" data-en="Type of Session:">نوع التصوير:</label>
+      <select id="session-type">
+        <option value="عائلي" data-ar="عائلي" data-en="Family">عائلي</option>
+        <option value="بورتريه" data-ar="بورتريه" data-en="Portrait">بورتريه</option>
+      </select>
+
+      <button id="send-booking" data-ar="إرسال" data-en="Send">إرسال</button>
+      <button id="close-form" data-ar="إغلاق" data-en="Close">إغلاق</button>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

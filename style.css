@@ -1,0 +1,124 @@
+@import url('https://fonts.googleapis.com/css2?family=Cairo:wght@400;600&family=Poppins:wght@400;600&display=swap');
+
+body {
+  margin: 0;
+  font-family: 'Cairo', 'Poppins', sans-serif;
+  background: linear-gradient(-45deg, #0d0d0d, #1a0000, #330000, #0d0d0d);
+  background-size: 400% 400%;
+  animation: gradientMove 10s ease infinite;
+  color: #fff;
+}
+
+@keyframes gradientMove {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 40px;
+  background: rgba(0, 0, 0, 0.6);
+  backdrop-filter: blur(10px);
+}
+
+#title {
+  font-size: 28px;
+  color: #ff1a1a;
+  letter-spacing: 2px;
+}
+
+#lang-toggle {
+  background: #ff1a1a;
+  border: none;
+  color: white;
+  padding: 10px 20px;
+  font-size: 16px;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+#lang-toggle:hover {
+  background: #ff4d4d;
+}
+
+.cards {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  padding: 40px;
+  gap: 30px;
+}
+
+.card {
+  background: rgba(255, 255, 255, 0.05);
+  border: 1px solid #ff1a1a;
+  border-radius: 20px;
+  padding: 25px;
+  width: 320px;
+  text-align: center;
+  transition: 0.4s;
+}
+.card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 0 20px #ff1a1a;
+}
+
+.price {
+  display: block;
+  margin: 15px 0;
+  font-weight: bold;
+  color: #ff4d4d;
+}
+
+.book-btn {
+  background: #ff1a1a;
+  border: none;
+  color: white;
+  padding: 10px 20px;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+.book-btn:hover {
+  background: #ff4d4d;
+}
+
+.booking-form {
+  position: fixed;
+  top: 0; left: 0; right: 0; bottom: 0;
+  background: rgba(0,0,0,0.8);
+  display: none;
+  justify-content: center;
+  align-items: center;
+}
+
+.form-content {
+  background: #1a1a1a;
+  border: 1px solid #ff1a1a;
+  border-radius: 15px;
+  padding: 30px;
+  width: 300px;
+  text-align: center;
+}
+
+input, select {
+  width: 90%;
+  padding: 10px;
+  margin: 8px 0 15px;
+  border-radius: 8px;
+  border: 1px solid #ff4d4d;
+  background: #0d0d0d;
+  color: white;
+}
+
+button {
+  font-family: 'Cairo', 'Poppins', sans-serif;
+}
+
+#send-booking, #close-form {
+  margin-top: 10px;
+  width: 45%;
+}
